@@ -1,0 +1,11 @@
+{
+    "keys": [
+        {
+            "kty": "RSA",
+            "alg": "RS384",
+            "kid": "application-key",
+            "n": "rtYA43VOt5olntFcPqZ2Pyur7w7oAMV-0saImG-zz88iQkc20sqeVRFVWD5Q2uEo78xWhxP21UqqIlRAkMjdRGbIPEh1-lmInuCDnGtDC--SL_f8HeRmDR7d7ERsb-RKZembSR7mBcNsuNixQl7x5Lhf9audka83hwNwHp-H4cGA9XphNQwBE8uqfSaPdTk32PM2tQXroEVUxHYkzUFF3XFPbdObEVv_bM4jpOsais_xMlOchUX9xf89FtFLxjmyrPoJscstkh2rYGU-l3FXy1xP2yL7D9noT_zQTTI9AHtFjDkjEwAuhsNTNN_f5sgeQnd30UszOUzXArAf9mf-k8ywphrTqgtKdCgpzjoXofi-w_Un4MVEuuvNHPasud6hacn3SaH69VQR6PGcKpqkDMLYB4cp0C3qPGb10gVkiYphfoOJ_LxM3CEyxInZitTj0N1CuFUWA2fgGgnDvn4YsMi595KhNNK6dHX7CcxYBdYEp1nr9roeOXh_SDLeTRxx",
+            "e": "AQAB"
+        }
+    ]
+}
